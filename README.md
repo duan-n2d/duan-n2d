@@ -43,14 +43,45 @@ Every number below is measured by the repo's own scripts; each README has an "Ho
 
 **Learning & research:** [AI-Augmented DE Roadmap](https://github.com/duan-n2d/learning-data-platform) · [Modern Data Stack deck](https://duan-n2d.github.io/modern-data-stack/) · [Churn prediction with time-series classification](https://github.com/duan-n2d/Predicting-customers-churn-using-time-series-classification) (paper summary: MINIROCKET, LSTM)
 
+## 📨 Kafka Roadmap for Data Engineering
+
+Apache Kafka is more than a message broker: it is a central nervous system for modern data architectures such as real-time analytics and data lakehouses. This roadmap focuses on the parts most relevant to a Data Engineer: reliable pipelines, data contracts, quality, and system integration.
+
+### Six learning stages
+
+1. **Kafka fundamentals for data** — KRaft architecture, data retention, log compaction, partitioning, keys, ordering, and avoiding data skew.
+2. **Data ingestion and integration** — Kafka Connect, Debezium CDC from PostgreSQL/MySQL/MongoDB, source and sink connectors, and the pipeline `PostgreSQL → Debezium → Kafka → S3/MinIO (Parquet)`.
+3. **Schema management and data contracts** — Confluent Schema Registry, Avro/Protobuf/JSON Schema, and backward, forward, and full compatibility modes for safe schema evolution.
+4. **Stream processing** — ksqlDB for straightforward transformations, plus Apache Flink or Spark Structured Streaming for windowing, watermarking, late data, joins, and stateful processing.
+5. **Advanced patterns** — exactly-once semantics, transactions, `read_committed`, dead-letter queues for poison messages, and Kafka integration with Apache Iceberg, Apache Hudi, or Delta Lake.
+6. **Operations and cloud** — Docker Compose/localstack for local development; Confluent Cloud, Amazon MSK, or Redpanda in the cloud; and Prometheus/Grafana monitoring with consumer lag as a key pipeline-health metric.
+
+### Recommended stack
+
+Python (PyFlink or PySpark) or Java/Scala · Debezium · Apache Flink or Spark Structured Streaming · Confluent Schema Registry + Avro · AWS S3 or MinIO · Apache Iceberg/Delta Lake · Docker, Docker Compose, and basic Kubernetes.
+
+### Portfolio project: real-time analytics pipeline
+
+Build an end-to-end pipeline that captures an `orders` table in PostgreSQL with Debezium, publishes CDC events to Kafka, manages Avro schemas with Schema Registry, aggregates revenue in five-minute tumbling windows with Flink or ksqlDB, and writes Parquet results to S3 through a Kafka Connect sink. Optionally query the lake with DuckDB or Athena.
+
+### Learning resources
+
+- [Confluent Developer](https://developer.confluent.io/) hands-on tutorials.
+- *Kafka: The Definitive Guide* — focus on Kafka Connect, Schema Registry, and stream processing.
+- *Designing Data-Intensive Applications* by Martin Kleppmann — especially the chapters on stream processing and message brokers.
+- Stephane Maarek’s Apache Kafka courses, particularly Kafka Connect, Kafka Streams, and Schema Registry.
+
+The priority for a Data Engineer is data reliability, schema evolution, and integration. Deep broker performance tuning is generally a later concern for SRE or platform engineering work.
+
 ## 🔧 Open-source contributions
 
 | Project | Pull request | Status |
 |---|---|---|
 | Apache Spark | [Fix `min_periods` for `Rolling.count` to match pandas (SPARK-43432)](https://github.com/apache/spark/pull/60614) | open |
 | Apache Airflow | [Reject serde uuid and datetime payloads from a newer version](https://github.com/apache/airflow/pull/77012) | open |
+| Apache Airflow | [Render templated API base URLs before computing the execution API URL](https://github.com/apache/airflow/pull/77672) | open |
 | dlt | [Support delete-insert with `destination_scope` on Delta (filesystem)](https://github.com/dlt-hub/dlt/pull/4687) | open |
-| Apache Ossie (incubating) | [dbt converter: keep the time spine and aggregation time dimension](https://github.com/apache/ossie-converters/pull/309) | open |
+| Apache Ossie (incubating) | [dbt converter: keep the time spine and aggregation time dimension](https://github.com/apache/ossie-converters/pull/309) | merged |
 | PySATL | [Add the Pareto distribution family](https://github.com/PySATL/pysatl-core/pull/163) | open |
 | Apache Arrow JS | [Reject record batches with missing dictionaries](https://github.com/apache/arrow-js/pull/539) | open |
 | Polars | [Preserve fractional scalar values in Series ops](https://github.com/pola-rs/polars/pull/30893) | closed |
