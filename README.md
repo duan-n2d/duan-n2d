@@ -23,8 +23,10 @@
 
 ---
 
+<p align="center"><strong>I build reliable data platforms and practical AI tools, from streaming pipelines to learning systems.</strong></p>
+
 ## 🧑‍💻 About Me
-Data engineer with 2+ years in analytics engineering and data quality, turning raw marketing, sales, and call-center data into reconciled datasets, data marts, and semantic layers. I defined the Lead → Call → Order funnel for operations and strategy teams, built layered views for 15+ enterprise clients at Antsomi, and created a Claude MCP semantic layer used daily by 10+ people. I combine strong SQL, data quality, and Power BI skills with the engineering depth to run the pipelines behind analytics.
+Data engineer at Dentsu – Merkle CXM with 2+ years in analytics engineering and data quality. I turn marketing, sales, and call-center data into reconciled datasets and semantic layers. My work includes Lead → Call → Order reporting, SQL models for 15+ enterprise clients, and a Claude MCP semantic layer used daily by 10+ people.
 
 ## 🚀 Featured Projects
 
@@ -32,37 +34,46 @@ Selected work, with methods and limitations documented in the linked repositorie
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**Learning OS**](https://github.com/duan-n2d/learning-os) | Personal study desk with learning paths, spaced review, tests, notes, AI chat and a searchable knowledge inbox. Ten tracks include languages, data/AI engineering, Kafka and system design; content is published in reviewed batches. [UI preview](https://github.com/duan-n2d/learning-os#demo-preview-2026-12-05) | React, TypeScript, Hono, Cloudflare Workers, D1 |
-| [**OpenLake Commerce Platform**](https://github.com/duan-n2d/openlake-commerce-platform) | Locally verified commerce pipeline: PostgreSQL CDC → Debezium → Kafka → Flink → Iceberg, with Trino/dbt marts, Great Expectations and an API. Core pipeline and add-ons were validated locally in December 2026; deployment hardening is ongoing | Docker Compose, Kafka, Flink, Iceberg, Trino, dbt, Dagster |
-| [**Customer Identity Platform**](https://github.com/duan-n2d/customer-identity-platform) | Identity resolution and Customer 360 across POS, e-commerce, CRM and loyalty: stable person IDs, data contracts, GDPR erasure, dbt gold layer, Delta export. 98.8% precision and 99.9–100% day-over-day ID stability on 6,000 synthetic people over 4 daily runs; ablation across 3 seeds | Python, DuckDB, Splink, dbt, Delta Lake, FastAPI, Airflow |
-| [**Uplift Targeting Engine**](https://github.com/duan-n2d/uplift-targeting-engine) | Who should get a voucher when only 20% can? S/T/X-learners on Criteo's 14M-row randomised experiment with bootstrap Qini/AUUC and a leakage study. Top 20% yields 4× random's incremental conversions; on conversion it ties a plain response model, and the README says so | LightGBM, MLflow, FastAPI, Streamlit |
-| [**OSS Pulse**](https://github.com/duan-n2d/oss-pulse) | How fast do Spark, Airflow, Polars, dbt, DuckDB and 9 other data projects review and merge PRs? dbt-duckdb star schema (SCD2, incremental, contracts) over 40,488 human-authored PRs as of 2026-12-07, pseudonymised contributors, volume-anomaly monitoring, daily Actions → [live dashboard](https://duan-n2d.github.io/oss-pulse/). Across projects, newcomers wait 19.2 h for a first response vs 5.8 h for maintainers | dbt, DuckDB, GitHub API, GH Archive, GitHub Actions/Pages |
-| [**WorldCup Pulse**](https://github.com/duan-n2d/worldcup-pulse) | $0 serverless lakehouse on real API data (104 matches, 48 teams): medallion ETL, quality checks, a Bronze replay after the source went offline · [live app](https://huggingface.co/spaces/n2d/worldcup-pulse-overview) | GitHub Actions, DuckDB, Hugging Face, Streamlit |
-| [**Dylxn Assistant**](https://github.com/duan-n2d/dylxn-assistant) | Local-first RAG over a data-engineering knowledge base, evaluated on a 60-question golden set: hybrid retrieval hit@5 90% vs 78% semantic-only after fixing the keyword path | Python, Qdrant, E5, SQLite FTS5, Ollama, FastAPI |
+| [**Learning OS**](https://github.com/duan-n2d/learning-os) | Personal study desk with learning paths, spaced review, tests, AI chat and a searchable knowledge inbox. Ten tracks; content is released in reviewed batches. [UI preview](https://github.com/duan-n2d/learning-os#demo-preview-2026-12-05) | React, TypeScript, Hono, Cloudflare Workers, D1 |
+| [**OpenLake Commerce Platform**](https://github.com/duan-n2d/openlake-commerce-platform) | Locally verified PostgreSQL CDC → Kafka → Flink → Iceberg pipeline, with Trino/dbt marts, quality checks and an API. Deployment hardening is ongoing. | Docker Compose, Debezium, Kafka, Flink, Iceberg, Trino, dbt |
+| [**Customer Identity Platform**](https://github.com/duan-n2d/customer-identity-platform) | Customer 360 across four synthetic retail sources, with stable IDs, data contracts and a dbt gold layer. Measured 98.8% pair precision and 99.9–100% day-over-day ID stability on 6,000 synthetic people. | Python, DuckDB, Splink, dbt, Delta Lake, FastAPI |
+| [**Uplift Targeting Engine**](https://github.com/duan-n2d/uplift-targeting-engine) | Budget-aware targeting on Criteo's 14M-row experiment. At a 20% budget, the selected uplift model finds 4× random targeting's incremental conversions; on conversion, it ties a response model. | LightGBM, MLflow, FastAPI, Streamlit |
+| [**OSS Pulse**](https://github.com/duan-n2d/oss-pulse) | Daily dbt/DuckDB pipeline over 40,488 open-source PRs (2026-12-07), with SCD2, contracts and data health checks. Newcomers waited 19.2 h for a first response versus 5.8 h for maintainers. [Live dashboard](https://duan-n2d.github.io/oss-pulse/) | dbt, DuckDB, GitHub API, GH Archive, GitHub Actions |
+| [**WorldCup Pulse**](https://github.com/duan-n2d/worldcup-pulse) | Serverless lakehouse on real API data: 104 matches, quality checks and a Bronze replay after the source went offline. [Overview app](https://huggingface.co/spaces/n2d/worldcup-pulse-overview) | GitHub Actions, DuckDB, Hugging Face, Streamlit |
+| [**Dylxn Assistant**](https://github.com/duan-n2d/dylxn-assistant) | Local-first RAG over data-engineering notes. Hybrid retrieval reached 90% hit@5 versus 78% semantic-only on a 60-question project evaluation set. | Python, Qdrant, E5, SQLite FTS5, Ollama, FastAPI |
 | [**Analytics Case Studies**](https://github.com/duan-n2d/analytics-case-studies) | BI dashboards, RFM segmentation, SQL marketing engine, and Data Got Talent 2024 submissions | Power BI, SQL, Python |
 
 **Other explorations:** [Elite Football DecisionOps](https://github.com/duan-n2d/elite-football-club-decisionops-lakehouse) (governed data products; the runnable core is plain Python) · [Azure End-to-End DE](https://github.com/duan-n2d/Azure-End-to-End-Data-Engineering-Solution) (tutorial-based ADF pipelines; notebooks not included)
 
 **Learning & research:** [AI-Augmented DE Roadmap](https://github.com/duan-n2d/learning-data-platform) · [Modern Data Stack deck](https://duan-n2d.github.io/modern-data-stack/) · [Churn prediction with time-series classification](https://github.com/duan-n2d/Predicting-customers-churn-using-time-series-classification) (paper summary: MINIROCKET, LSTM)
 
-
 ## 🔧 Open-source contributions
+
+Selected pull requests (status checked 2026-12-07):
 
 | Project | Pull request | Status |
 |---|---|---|
 | Apache Spark | [Fix `min_periods` for `Rolling.count` to match pandas (SPARK-43432)](https://github.com/apache/spark/pull/60614) | open |
 | Apache Airflow | [Reject serde uuid and datetime payloads from a newer version](https://github.com/apache/airflow/pull/77012) | open |
-| Apache Airflow | [Render templated API base URLs before computing the execution API URL](https://github.com/apache/airflow/pull/77672) | open |
 | dlt | [Support delete-insert with `destination_scope` on Delta (filesystem)](https://github.com/dlt-hub/dlt/pull/4687) | open |
 | Apache Ossie (incubating) | [dbt converter: keep the time spine and aggregation time dimension](https://github.com/apache/ossie-converters/pull/309) | merged |
+| easystats/bayestestR | [`bayesian_as_frequentist()`: pass brms `shape` and `phi` formulas as `dispformula`](https://github.com/easystats/bayestestR/pull/806) | merged |
+
+<details>
+<summary>More pull requests</summary>
+
+| Project | Pull request | Status on 2026-12-07 |
+|---|---|---|
+| Apache Airflow | [Render templated API base URLs before computing the execution API URL](https://github.com/apache/airflow/pull/77672) | open |
 | PySATL | [Add the Pareto distribution family](https://github.com/PySATL/pysatl-core/pull/163) | open |
 | Apache Arrow JS | [Reject record batches with missing dictionaries](https://github.com/apache/arrow-js/pull/539) | open |
 | Polars | [Preserve fractional scalar values in Series ops](https://github.com/pola-rs/polars/pull/30893) | closed |
 | Fivetran dbt_recurly | [Order `is_most_recent_record` with nulls last so warehouses agree](https://github.com/fivetran/dbt_recurly/pull/57) | closed |
-| easystats/bayestestR | [`bayesian_as_frequentist()`: pass brms `shape` and `phi` formulas as `dispformula`](https://github.com/easystats/bayestestR/pull/806) | merged |
 | wheelgap/tracker | [Optional python field so a note can retire per Python](https://github.com/wheelgap/tracker/pull/53) | merged |
 | Satellite mosaicking pipeline | [State the actual land/sea mask requirements](https://github.com/buckai-observatory/Automated-Cloud-Removal-and-Seamless-Satellite-Image-Mosaicking-Pipeline/pull/57) | merged |
 | Free LLM API Hub | [Add a Try it playground link for Jina AI Reader](https://github.com/pacocartones/free-llm-api-hub/pull/780) | merged |
+
+</details>
 
 ## 🔄 Analytics Data Flow
 
