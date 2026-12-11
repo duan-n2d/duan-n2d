@@ -2,7 +2,7 @@
 	<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Duan%20Nguyen%20Duy&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Engineering%20%C2%B7%20Analytics%20Engineering%20%C2%B7%20Data%20Quality&descAlignY=58&descSize=18" alt="banner" />
 </p>
 
-<h1 align="center">Hello, I'm Duan Nguyen Duy 👋</h1>
+<h1 align="center">Hello, I'm Duan Nguyen 👋</h1>
 
 <p align="center">
 	Ho Chi Minh City
