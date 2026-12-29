@@ -61,7 +61,7 @@ Merged pull requests:
 
 ### Experience
 
-**Junior Data Engineer · Dentsu – Merkle CXM** · September 2025–present
+**Data Engineer · Dentsu – Merkle CXM** · September 2025–present
 
 - Build and operate Airflow/Python integrations across databases, APIs, SFTP and Salesforce Marketing Cloud, with reconciliation, retries and monitoring.
 - Delivered Lead → Call → Order reporting and a Claude MCP semantic layer for business questions; designed lead-distribution workflows.
