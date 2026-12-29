@@ -8,7 +8,7 @@
 	Ho Chi Minh City
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/duannguyen2606/">LinkedIn</a> · <a href="https://github.com/duan-n2d?tab=repositories">Repositories</a></p>
+<p align="center"><a href="https://duan-nguyen.pages.dev/">Portfolio</a> | <a href="https://www.linkedin.com/in/duannguyen2606/">LinkedIn</a> · <a href="https://github.com/duan-n2d?tab=repositories">Repositories</a></p>
 
 ---
 
@@ -23,10 +23,10 @@ Selected work, with methods and limitations documented in the linked repositorie
 
 | Project | What it shows | Stack |
 |---|---|---|
-| [**Learning OS**](https://github.com/duan-n2d/learning-os) | Personal study desk with learning paths, spaced review, tests, AI chat and a searchable knowledge inbox. Ten tracks; content is released in reviewed batches. [UI preview](https://github.com/duan-n2d/learning-os#demo-preview-2026-12-05) | React, TypeScript, Hono, Cloudflare Workers, D1 |
-| [**OpenLake Commerce Platform**](https://github.com/duan-n2d/openlake-commerce-platform) | Locally verified PostgreSQL CDC → Kafka → Flink → Iceberg pipeline, with Trino/dbt marts, quality checks and an API. Deployment hardening is ongoing. | Docker Compose, Debezium, Kafka, Flink, Iceberg, Trino, dbt |
 | [**Customer Identity Platform**](https://github.com/duan-n2d/customer-identity-platform) | Customer 360 across four synthetic retail sources, with stable IDs, data contracts and a dbt gold layer. Measured 98.8% pair precision and 99.9–100% day-over-day ID stability on 6,000 synthetic people. | Python, DuckDB, Splink, dbt, Delta Lake, FastAPI |
-| [**Uplift Targeting Engine**](https://github.com/duan-n2d/uplift-targeting-engine) | Budget-aware targeting on Criteo's 14M-row experiment. At a 20% budget, the selected uplift model finds 4× random targeting's incremental conversions; on conversion, it ties a response model. | LightGBM, MLflow, FastAPI, Streamlit |
+| [**OpenLake Commerce Platform**](https://github.com/duan-n2d/openlake-commerce-platform) | Locally verified PostgreSQL CDC → Kafka → Flink → Iceberg pipeline, with Trino/dbt marts, quality checks and an API. Deployment hardening is ongoing. | Docker Compose, Debezium, Kafka, Flink, Iceberg, Trino, dbt |
+| [**Uplift Targeting Engine**](https://github.com/duan-n2d/uplift-targeting-engine) | Offline Criteo ad experiment: estimated 92 incremental conversions per 100k at a 20% budget, versus 23 random and 96 response; not verified retail voucher impact. | LightGBM, MLflow, FastAPI, Streamlit |
+| [**Learning OS**](https://github.com/duan-n2d/learning-os) | Personal study desk with learning paths, spaced review, tests, AI chat and a searchable knowledge inbox. Ten tracks; content is released in reviewed batches. [UI preview](https://github.com/duan-n2d/learning-os#demo-preview-2026-12-05) | React, TypeScript, Hono, Cloudflare Workers, D1 |
 | [**OSS Pulse**](https://github.com/duan-n2d/oss-pulse) | Daily dbt/DuckDB pipeline over 40,488 open-source PRs (2026-12-07), with SCD2, contracts and data health checks. Newcomers waited 19.2 h for a first response versus 5.8 h for maintainers. [Live dashboard](https://duan-n2d.github.io/oss-pulse/) | dbt, DuckDB, GitHub API, GH Archive, GitHub Actions |
 | [**WorldCup Pulse**](https://github.com/duan-n2d/worldcup-pulse) | Serverless lakehouse on real API data: 104 matches, quality checks and a Bronze replay after the source went offline. [Overview app](https://huggingface.co/spaces/n2d/worldcup-pulse-overview) | GitHub Actions, DuckDB, Hugging Face, Streamlit |
 | [**Dylxn Assistant**](https://github.com/duan-n2d/dylxn-assistant) | Local-first RAG over data-engineering notes. Hybrid retrieval reached 90% hit@5 versus 78% semantic-only on a 60-question project evaluation set. | Python, Qdrant, E5, SQLite FTS5, Ollama, FastAPI |
